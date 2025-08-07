@@ -1,0 +1,2 @@
+# .cmk
+CMK Plugins
